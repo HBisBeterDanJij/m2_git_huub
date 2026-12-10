@@ -1,0 +1,4001 @@
+fileFormatVersion: 2
+guid: 35e60285b25b091498f3e66e1f620706
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6201443704919388453
+    second: madelinespritesheet_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: madelinespritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde82b99ecb00f9a0800000000000000
+      internalID: -6201443704919388453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d11913baf1265f4ca19c4cd7217745a
+      internalID: -156408283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a36b2c10f97f6864c894cbf684bcb74f
+      internalID: -1085651703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a29ae157a0ed58a4cab10572877df8f8
+      internalID: -661110740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a2270c45ae01b34382c78f41a015025
+      internalID: -1359449231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848b313900c7fad4fb6e3380c8b1c750
+      internalID: 188509639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439d3745ed6094544b6af9d57d5940a2
+      internalID: 1885170713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2da1e6812e66a4dabd030262a55f19
+      internalID: 1005803867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8914b4e1c5c8049b7299957a7ad53e
+      internalID: -157944010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 319e95bb4bb76304da4e7fac53ced479
+      internalID: 967325815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53aa618bf77bf184a93c5f0c48697a74
+      internalID: -890108424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed013804f0ab16419f2ffd3d3ee5063
+      internalID: -1964762293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eaf7d0d4dba7d1429c6b3462c438096
+      internalID: 1972112163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 290
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7f64e7b99e34c48af9824e8deafae8
+      internalID: 2078714295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d4c158a2f5c514a8c8a6c1ff0784ab
+      internalID: -1618648997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c532a84dda04c4489ca800f3da2a41f
+      internalID: -196499337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4e4615a5e43bde4aa24d11e1d7146dc
+      internalID: 318239180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13233f351f5b7e1419aac4894e8d0311
+      internalID: -496806707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc515da0375d5e43aacbe2d831a4121
+      internalID: -942117074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119b846fcf5cacc4e8105fd299fa9fe5
+      internalID: 770422750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f0c30f4ae569f4c9a6f1298a102d56
+      internalID: 1066798978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35166cb5224b950459816a87be53b917
+      internalID: -1612249761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e1708db079554246b4313760def24ac
+      internalID: -1401670202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ffdbc8debaa4ac47adfdec48d26a257
+      internalID: 420278115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a22f04169f9f6498706b0041c00ca4
+      internalID: 1471332184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778c8998e7f0944438c0dc4e724d8536
+      internalID: 1796099821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b4360eb1a1b7404089475a5df12f0ff
+      internalID: -159609279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 265
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79587503974dc24d8b9b72a3a55856b
+      internalID: 452850927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42311a77e8f1c4842beb94aa1b63dd3a
+      internalID: 1887394065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d63562238fd22fb4d8f1c9c5fb3e2aea
+      internalID: -1248430897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c02d7914fb7af4e9bc60dbb093ec94
+      internalID: -1435767255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fc61a9e171afca438308927cd92dbb5
+      internalID: 1592044086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3561eb9c66e7044a0a421c2b84643c
+      internalID: 1994540964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002ce6657e197424e967dd862cd5c7a9
+      internalID: -2107491549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988fbe1a77c6e5546a45f28d551ed582
+      internalID: -219090983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 192f3aa931e558c48b0c29446446aa1d
+      internalID: -1632099792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8caa2b27d5eae864da7328deeb5429c6
+      internalID: 694766738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e966214427f98d640acd963dda67891e
+      internalID: 695207641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346e55b6e060fce4e9abd29ae3352856
+      internalID: 27303921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938c6cd6498e3aa4c9b2033ebc2f4a3e
+      internalID: -1177213978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d01a77318d6f284f9210c03a5fa9719
+      internalID: -36975610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 240
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21d53e0600cfdad45ac025ca204c0537
+      internalID: -1757704167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0740f2b278b30c47bf09aab7ead511c
+      internalID: -367626166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b043358bee6a41e4ba390abdc8def334
+      internalID: 178995458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e609bca2fd0954948be968c54323db37
+      internalID: -1019973219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_45
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b042324ed2c1d469d832ecb494e114
+      internalID: 1966412325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_46
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb5bc5a1dbe19344293627ce0fdd5e6b
+      internalID: 1237925592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_47
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58140495bcd33f44a9904d1673784ed
+      internalID: -831477448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_48
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8fb08162e9e624438403f2c8e5be23c
+      internalID: 1871269866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_49
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e71b17fedb1a0f42abdbd55acd37254
+      internalID: 1584874054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_50
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f73dcd67e108214c81574c3460fb989
+      internalID: 2075995662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_51
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61f409dc3c60d349821c149fa5d4f5c
+      internalID: -1154146179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_52
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87139118c5677344b40d729def84404
+      internalID: 1499338088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_53
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ea04b8e2110d640b3f6e189ba6c4b0
+      internalID: 1059055717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_54
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b2cfbfca806b84cbb4eb67b7839439
+      internalID: -1050054736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_55
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 215
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0d27429445224c4ab785c5e2bc5113f
+      internalID: -761320062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c48385baa3a975043a212be291253e4a
+      internalID: 1385799472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_57
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98ee0a9412fc33749a0059f4416b28ef
+      internalID: 126730397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_58
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abedad17c93bb544bbfddef9eca8f36b
+      internalID: 1672712071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_59
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37dbba8369f1c04c82832ee89192227
+      internalID: -602526459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_60
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 184355fe9da4dc04c8ab95f122ffedb7
+      internalID: 561607818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_61
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b5767ccfbd31b4988fff8128d38d59
+      internalID: -335152889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_62
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 227126c17e5a0d5448c4eaaa0fc22b17
+      internalID: -872974359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_63
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074c40f3b42ed9a49a84f5e175ce5636
+      internalID: 1664110793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_64
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89f9d76563d69a14fa973d6aaf7c07d0
+      internalID: 1113770175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_65
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034a77058e78e75419a92ff0f05f9e17
+      internalID: -538405734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_66
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf2e5c36d2a85d49ab95274e5f23053
+      internalID: -2050560973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_67
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1de653596f69fe428372c5d1d61cff3
+      internalID: 327659062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_68
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cedaf878fd447f441b9984ef962cba6b
+      internalID: 1580302359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_69
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 190
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b995a3e31d9a92948972b1ea3a6ea7dd
+      internalID: 934647413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c20971f4294e24fae8a8509f0c6135
+      internalID: -987555628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_71
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b42cddc611fc8a4ea8c914a5a17b284
+      internalID: 1499523956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_72
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2814145a68dbc4e4c802b88ad17d4432
+      internalID: 2106120829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_73
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ab126133ef9cc940b5a92862a67e671
+      internalID: -577038233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_74
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae75b48d581535499f95a950a579fac
+      internalID: 1083105430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_75
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26bf9003874d80842b5d657ec92a8c7a
+      internalID: -75866476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_76
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d2332b7ade52c54eb58d47a310a969a
+      internalID: -1490632409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_77
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29728aaae5f254c4d97ee3e6bd2a253f
+      internalID: 1083773886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_78
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310647bd68e120a4c82e8805a1f247de
+      internalID: -1935638809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_79
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e951d31ce7517f240893439dd7081bab
+      internalID: 2060014533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_80
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2b32f3aee943f4c842554ca141411d
+      internalID: -1896105720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_81
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a552613821ce9f84ea2bd5c4e8311216
+      internalID: -681428776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_82
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df894bce54d6eb4a9cda3513c40d6b7
+      internalID: -551987055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_83
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 165
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd7cfa86c3d6de4997dfa8e1bcca0c4
+      internalID: -887280080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b27c24361fccb41a2f0c930da9b100
+      internalID: -427704692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_85
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbb0c8ecf21ac3d4db91cc1976965769
+      internalID: -1093684032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_86
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222fa3720befcc9409041bdf16e9131a
+      internalID: 409895051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_87
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778bfa9afea2bef4884ad98dcae51e46
+      internalID: 495769664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_88
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c0f0ee89882994498e93cc61a82f1f3
+      internalID: 1897845112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_89
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c671c717b3a50ff4d903e711ea998e46
+      internalID: -1589124000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_90
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a16ee08bbbec1847837e8876999afd5
+      internalID: -369468524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_91
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd27c531d0b59a4baa03ae4615821ac
+      internalID: 146160207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_92
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d639f4bb805d449a2ab1903b6af3b4
+      internalID: 286150907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_93
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e2a4c51c09326b44b02a662eececd2f
+      internalID: -2114234664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_94
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f573b0e7e8e5a4383a9311e72343e9
+      internalID: 2012079913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_95
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0921013061ff9ca49b548dc6fbead4f4
+      internalID: 2029573876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_96
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd766e91e7af3a44b04f85e9f7256bf
+      internalID: -825364621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_97
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 140
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c19f60d963d3c43489461b168f44539f
+      internalID: -1988265094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_98
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b64c3ed12c71abe4e996814cda15e8d8
+      internalID: 1595613510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_99
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723da69ecd9ce6245a2769b4dbe2631c
+      internalID: -1910640261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_100
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f830560334778834fb7800ebc92b3212
+      internalID: -1828191953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_101
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab66931db83f764eb59b832ae849717
+      internalID: 634561393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_102
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4091822a7bb634d4780b858957f0e855
+      internalID: 605886549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_103
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d1eb190e3634d43a3f207e35f4a90d
+      internalID: -1402158551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_104
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8900210ba46ce04b84fa84aa317bccd
+      internalID: 1665376231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_105
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87dc903393c4ad2489706645a45b8a25
+      internalID: 1314554107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_106
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09ce8c353441fc4f94157fb29b3d8af
+      internalID: 1432452822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_107
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17d0248acf68048479a4d6fc7126ee22
+      internalID: 596259589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_108
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c532d89f478c4b499184bb2255d25e3
+      internalID: -111746112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_109
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6b0bff421c3d740811bd57fb453447
+      internalID: -1244405758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_110
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08ec3ea96449c34c94843828e7b8fa3
+      internalID: 251116770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_111
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 115
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781e46d1ccf081d46a4fd4089d4f792b
+      internalID: 1834100080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_112
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 973c33738639abb4e994ff0679d6ca6d
+      internalID: 1756750364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_113
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ce308e5bc4f694bbb65ad5874c5e2c
+      internalID: -1209137620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_114
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1093012e8625049bd56b3f0c7ca18d
+      internalID: 2045317225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_115
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 958b4e19ef2f36241b24de7c01c526f4
+      internalID: -1948525786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_116
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c231cf8e6a5237c40af0cd90a4beab40
+      internalID: 803079296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_117
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d790b076353da3248b5bcee7b2247979
+      internalID: 856078425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_118
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e24c0eeba3f51c449b15b84747f783d
+      internalID: 207356464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_119
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac4d474b7cae6f45bf7d71ff5134b38
+      internalID: 2112378695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_120
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac491d25b152ce4eb77ff3cc973a102
+      internalID: 1454665006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_121
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3440e6bf31f25342b2b51917e9518ed
+      internalID: 1965907659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_122
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3ec67d211f373c4584a843596d056d5
+      internalID: -1746837261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_123
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 718d3d314533b3f4dbcd8505eddf0613
+      internalID: -266649688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_124
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f00b9824e213f8498f94de2d30e5b7f
+      internalID: -326366431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_125
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 90
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 211299256a416184e95bf508ce3b7c62
+      internalID: 47208886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9132b68c41fe62941a64dfc1b0909afd
+      internalID: -106835321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_127
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 013c48a6af0ae9f42b97b85686798687
+      internalID: 1109032760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_128
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31438ababcfcca5478bf2c5cabaccd44
+      internalID: 2144338357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_129
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2156778bbf8ae384ca07b6b7a7a55a23
+      internalID: -590720569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_130
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0732c14de188346458eef0c5524af4d7
+      internalID: 763817874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_131
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ceaaf65557aeb04e9ce0d2fa029f451
+      internalID: -1333336375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_132
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d64b16566054ffb4dabb9752d109fb7b
+      internalID: -930253557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_133
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a30ca1b8ea6cd045a2c910c3df4a237
+      internalID: 551943634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_134
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6876d113e78b2634f903c08e5cc79319
+      internalID: 1110192870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_135
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c07ab56fa5501846a128e421efd72f2
+      internalID: -859624700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_136
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f3791466d080b4b870656d680efae5
+      internalID: 440117369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_137
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04a0263770fd2e4ead6e8514c0ce61b
+      internalID: -1651693943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_138
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0695374398353434aa299d66cec3236b
+      internalID: -1049887201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_139
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 65
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84beb7a24f517024c9666768ad9f0b74
+      internalID: 1331179690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ff51d7ebb2f4c24785d92909b0c79af
+      internalID: 2027117240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_141
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7053b7dd92c0904f93e5a1bd61cf283
+      internalID: 1239208450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_142
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5edf116865b903458ab9e862b070a1d
+      internalID: -218633979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_143
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c92e6b23c163e46aadce906d22343d
+      internalID: 1434309763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_144
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37d1fe8b00774a545b086cc4cbd7081f
+      internalID: -566139270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_145
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e746e24fef62c414fb196f72930a2b0f
+      internalID: 1850724322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_146
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e91da0fede28b56478bf7f5fa18d2137
+      internalID: 184310482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_147
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f93b8bb4bbc8b469713cfc22ca9dfd
+      internalID: -897769954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_148
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d5eefeeb382f0540a75c1591e68b6fc
+      internalID: 837114391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_149
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1905ec3a227080a44b84303fe0afea84
+      internalID: -491371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_150
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b237396f1b083de43baa0936a959dd3a
+      internalID: -1418739029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_151
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae54486002e41d347952b862c443b1ee
+      internalID: 2118896421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_152
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e61ca37b98a428945a49b06032cc3025
+      internalID: -789766371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_153
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 40
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e82525cddf44154b8299ec12afd90d9
+      internalID: -118462776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_154
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2de2a363ae88047b948ee5fdd43248
+      internalID: -661116054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_155
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73afb4cd9a81ba14482a2f257872b85b
+      internalID: 2127357793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_156
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38bc01216ce449a4099d9e7ab3a2c8fb
+      internalID: -1414869790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_157
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 537f3292e2a94294bac135cc1f7b69b1
+      internalID: 506544041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_158
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8900e8fe1210d478dbaba84c601446
+      internalID: 1176725958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_159
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36fa071a8d90a7468484093ebd383b9
+      internalID: -933878855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_160
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e65941c335e33419bb978989d9c48f
+      internalID: 1327674675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_161
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43a12d0e29dbb684798c1214d84ffffd
+      internalID: 2035147032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_162
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d16a3d8a6a57994db40c6e70203d8ff
+      internalID: 1420163535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_163
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66ef6606b5837334ba3d16da44e49a9d
+      internalID: 840495702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_164
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1de63790e7c7549810ffeb3647496e
+      internalID: -1253738387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_165
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875923414e8ce294a9e33ac10837686f
+      internalID: -280391714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_166
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f0104a266bd6540b60a957094453ce
+      internalID: 1374453433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madelinespritesheet_167
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aaac7b911466b44d9e95e0760bbcb2c
+      internalID: -630767537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1387e53d55d266e4ab5b185269713268
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":24.0,"y":25.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":2.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      madelinespritesheet_0: -6201443704919388453
+      madelinespritesheet_1: -156408283
+      madelinespritesheet_10: -890108424
+      madelinespritesheet_100: -1828191953
+      madelinespritesheet_101: 634561393
+      madelinespritesheet_102: 605886549
+      madelinespritesheet_103: -1402158551
+      madelinespritesheet_104: 1665376231
+      madelinespritesheet_105: 1314554107
+      madelinespritesheet_106: 1432452822
+      madelinespritesheet_107: 596259589
+      madelinespritesheet_108: -111746112
+      madelinespritesheet_109: -1244405758
+      madelinespritesheet_11: -1964762293
+      madelinespritesheet_110: 251116770
+      madelinespritesheet_111: 1834100080
+      madelinespritesheet_112: 1756750364
+      madelinespritesheet_113: -1209137620
+      madelinespritesheet_114: 2045317225
+      madelinespritesheet_115: -1948525786
+      madelinespritesheet_116: 803079296
+      madelinespritesheet_117: 856078425
+      madelinespritesheet_118: 207356464
+      madelinespritesheet_119: 2112378695
+      madelinespritesheet_12: 1972112163
+      madelinespritesheet_120: 1454665006
+      madelinespritesheet_121: 1965907659
+      madelinespritesheet_122: -1746837261
+      madelinespritesheet_123: -266649688
+      madelinespritesheet_124: -326366431
+      madelinespritesheet_125: 47208886
+      madelinespritesheet_126: -106835321
+      madelinespritesheet_127: 1109032760
+      madelinespritesheet_128: 2144338357
+      madelinespritesheet_129: -590720569
+      madelinespritesheet_13: 2078714295
+      madelinespritesheet_130: 763817874
+      madelinespritesheet_131: -1333336375
+      madelinespritesheet_132: -930253557
+      madelinespritesheet_133: 551943634
+      madelinespritesheet_134: 1110192870
+      madelinespritesheet_135: -859624700
+      madelinespritesheet_136: 440117369
+      madelinespritesheet_137: -1651693943
+      madelinespritesheet_138: -1049887201
+      madelinespritesheet_139: 1331179690
+      madelinespritesheet_14: -1618648997
+      madelinespritesheet_140: 2027117240
+      madelinespritesheet_141: 1239208450
+      madelinespritesheet_142: -218633979
+      madelinespritesheet_143: 1434309763
+      madelinespritesheet_144: -566139270
+      madelinespritesheet_145: 1850724322
+      madelinespritesheet_146: 184310482
+      madelinespritesheet_147: -897769954
+      madelinespritesheet_148: 837114391
+      madelinespritesheet_149: -491371
+      madelinespritesheet_15: -196499337
+      madelinespritesheet_150: -1418739029
+      madelinespritesheet_151: 2118896421
+      madelinespritesheet_152: -789766371
+      madelinespritesheet_153: -118462776
+      madelinespritesheet_154: -661116054
+      madelinespritesheet_155: 2127357793
+      madelinespritesheet_156: -1414869790
+      madelinespritesheet_157: 506544041
+      madelinespritesheet_158: 1176725958
+      madelinespritesheet_159: -933878855
+      madelinespritesheet_16: 318239180
+      madelinespritesheet_160: 1327674675
+      madelinespritesheet_161: 2035147032
+      madelinespritesheet_162: 1420163535
+      madelinespritesheet_163: 840495702
+      madelinespritesheet_164: -1253738387
+      madelinespritesheet_165: -280391714
+      madelinespritesheet_166: 1374453433
+      madelinespritesheet_167: -630767537
+      madelinespritesheet_17: -496806707
+      madelinespritesheet_18: -942117074
+      madelinespritesheet_19: 770422750
+      madelinespritesheet_2: -1085651703
+      madelinespritesheet_20: 1066798978
+      madelinespritesheet_21: -1612249761
+      madelinespritesheet_22: -1401670202
+      madelinespritesheet_23: 420278115
+      madelinespritesheet_24: 1471332184
+      madelinespritesheet_25: 1796099821
+      madelinespritesheet_26: -159609279
+      madelinespritesheet_27: 452850927
+      madelinespritesheet_28: 1887394065
+      madelinespritesheet_29: -1248430897
+      madelinespritesheet_3: -661110740
+      madelinespritesheet_30: -1435767255
+      madelinespritesheet_31: 1592044086
+      madelinespritesheet_32: 1994540964
+      madelinespritesheet_33: -2107491549
+      madelinespritesheet_34: -219090983
+      madelinespritesheet_35: -1632099792
+      madelinespritesheet_36: 694766738
+      madelinespritesheet_37: 695207641
+      madelinespritesheet_38: 27303921
+      madelinespritesheet_39: -1177213978
+      madelinespritesheet_4: -1359449231
+      madelinespritesheet_40: -36975610
+      madelinespritesheet_41: -1757704167
+      madelinespritesheet_42: -367626166
+      madelinespritesheet_43: 178995458
+      madelinespritesheet_44: -1019973219
+      madelinespritesheet_45: 1966412325
+      madelinespritesheet_46: 1237925592
+      madelinespritesheet_47: -831477448
+      madelinespritesheet_48: 1871269866
+      madelinespritesheet_49: 1584874054
+      madelinespritesheet_5: 188509639
+      madelinespritesheet_50: 2075995662
+      madelinespritesheet_51: -1154146179
+      madelinespritesheet_52: 1499338088
+      madelinespritesheet_53: 1059055717
+      madelinespritesheet_54: -1050054736
+      madelinespritesheet_55: -761320062
+      madelinespritesheet_56: 1385799472
+      madelinespritesheet_57: 126730397
+      madelinespritesheet_58: 1672712071
+      madelinespritesheet_59: -602526459
+      madelinespritesheet_6: 1885170713
+      madelinespritesheet_60: 561607818
+      madelinespritesheet_61: -335152889
+      madelinespritesheet_62: -872974359
+      madelinespritesheet_63: 1664110793
+      madelinespritesheet_64: 1113770175
+      madelinespritesheet_65: -538405734
+      madelinespritesheet_66: -2050560973
+      madelinespritesheet_67: 327659062
+      madelinespritesheet_68: 1580302359
+      madelinespritesheet_69: 934647413
+      madelinespritesheet_7: 1005803867
+      madelinespritesheet_70: -987555628
+      madelinespritesheet_71: 1499523956
+      madelinespritesheet_72: 2106120829
+      madelinespritesheet_73: -577038233
+      madelinespritesheet_74: 1083105430
+      madelinespritesheet_75: -75866476
+      madelinespritesheet_76: -1490632409
+      madelinespritesheet_77: 1083773886
+      madelinespritesheet_78: -1935638809
+      madelinespritesheet_79: 2060014533
+      madelinespritesheet_8: -157944010
+      madelinespritesheet_80: -1896105720
+      madelinespritesheet_81: -681428776
+      madelinespritesheet_82: -551987055
+      madelinespritesheet_83: -887280080
+      madelinespritesheet_84: -427704692
+      madelinespritesheet_85: -1093684032
+      madelinespritesheet_86: 409895051
+      madelinespritesheet_87: 495769664
+      madelinespritesheet_88: 1897845112
+      madelinespritesheet_89: -1589124000
+      madelinespritesheet_9: 967325815
+      madelinespritesheet_90: -369468524
+      madelinespritesheet_91: 146160207
+      madelinespritesheet_92: 286150907
+      madelinespritesheet_93: -2114234664
+      madelinespritesheet_94: 2012079913
+      madelinespritesheet_95: 2029573876
+      madelinespritesheet_96: -825364621
+      madelinespritesheet_97: -1988265094
+      madelinespritesheet_98: 1595613510
+      madelinespritesheet_99: -1910640261
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
